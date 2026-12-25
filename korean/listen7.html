@@ -1,0 +1,170 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lost and found · Café Annyeong</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:740px;padding:0 16px 30px;background:#faf8ff;color:#292853;font:16px/1.45 system-ui,sans-serif}header,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{padding:18px 0}strong{font:italic bold clamp(18px,4vw,26px) Georgia;color:#584496}a{color:#514683}button{background:white;color:#403579;border:1px solid #ded6f6;border-radius:30px;padding:12px 18px;font:600 16px system-ui;cursor:pointer;touch-action:manipulation}button:hover{border-color:#745abb}button:focus-visible,a:focus-visible{outline:3px solid #008076;outline-offset:3px}.go{background:#564195;color:white;border-color:transparent}main{text-align:center;background:white;border:1px solid #eae4fa;border-radius:28px;padding:clamp(12px,3vw,24px)}h1{font:700 clamp(26px,5vw,36px) Georgia;margin:10px 0 15px}.scene{border-radius:22px;position:relative;overflow:hidden;background:linear-gradient(#d6eaff 0 68%,#efc292 68% 72%,#f8dab6 72%)}.cafe{width:100%;display:block}.tray{position:absolute;inset:22% 4% 3%;display:flex;align-items:end;justify-content:center;gap:4%}.drink{padding:0;width:46%;max-height:100%;border:3px solid transparent;background:transparent;border-radius:20px;aspect-ratio:1;transition:.2s}.drink svg{width:100%;height:100%;display:block}.drink:enabled:hover{background:#ffffff60}.drink:disabled{cursor:default}.drink.ok{border-color:#207763;background:#ecfff5b0}.drink.dim{opacity:.33}.controls{justify-content:center;margin:12px 0}.controls button{font-size:15px;padding:11px 16px}#hint{min-height:3em;display:grid;place-content:center;margin:10px auto;color:#514674}#help{font-size:14px;font-weight:500;border:0;text-decoration:underline}small,footer{color:#635c83;font-size:13px}footer{margin-top:14px}summary{cursor:pointer}details{max-width:100%}#label{font-size:20px}#status{color:#842c40}#next{min-width:170px;margin:6px 0}.playing{box-shadow:0 0 0 4px #dfd5ff}.hidden,[hidden]{display:none!important}@media(max-width:430px){header a{font-size:13px}.controls button{padding:10px 12px}.tray{inset:22% 0 3%}.drink{width:47%}}
+.order{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px}.order span{display:grid;place-items:center;width:64px;height:56px;border-radius:14px;background:#f6f2ff;border:1px dashed #968bc7;font-size:13px}.order svg{width:52px;height:52px}.order .filled{background:#e4f7ee;border:1px solid #98cbbb}.review .drink{width:24%}.tray.review{gap:1%}.review .drink:focus{background:#fff9}#all{margin:12px}.review{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;justify-items:center;inset:5% 4%;background:#fff8efdb;border-radius:20px}.tray.review .drink{width:82%;height:auto;max-width:145px}.order span{width:clamp(42px,12vw,60px);height:auto;aspect-ratio:1}.order svg{width:100%;height:100%}.order{gap:4px}.scene{background:#efe8fc}.scene.sun{background:linear-gradient(#ffe5b6,#fff3d0)}.scene.moon{background:linear-gradient(#373668,#9189cc)}.scene.moon .drink.ok{background:#fff9ef}.scene.neutral .cafe{opacity:.25}.scene.moon .cafe circle:first-child{fill:white}.scene{transition:background .3s}.tray.review{grid-template-columns:repeat(4,1fr);inset:3%}.tray.review .drink{width:100%}.order span{width:58px}.scene.moon .drink:enabled:hover{background:#ffffff40}.scene .tray{inset:5% 2%;align-items:center}.scene .cafe{opacity:.12}.scene{background:#f1eaff}.tray .drink{max-width:48%;height:auto;width:auto;flex:1;max-height:100%}.tray .drink svg{max-height:100%}.tray .drink:only-child{max-width:54%}#answers{display:flex;justify-content:center;gap:12px}#answers div{display:grid;gap:6px}#answers button{font-size:14px;padding:11px 13px}#answers button:disabled{opacity:.45}#answers{margin:10px auto}#all{margin-top:18px}#receipt{display:flex;justify-content:center;align-items:center;gap:6px;margin:12px auto}#receipt button{padding:2px;border-radius:14px;width:clamp(42px,14vw,65px);background:#f3eeff}#receipt svg{display:block;width:100%}#receipt button.playing{background:#ceede0}.tray .picked{background:#e0f7eb;border-color:#427668}#label{padding:8px}#label b{white-space:nowrap}#receipt{flex-wrap:wrap}.scene.dusk{background:#d1d3f4}.scene.dawn{background:#ffe5bd}.tray button.found{background:#dff6ee;border-color:#438067}#receipt button{width:clamp(40px,10vw,60px)}#tray .still{display:block;width:52%;height:100%}#tray .still svg{width:100%;height:100%}</style>
+<header><strong>Café Annyeong</strong><a href="listen6.html">← Lesson 6</a></header>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="water" viewBox="0 0 180 180"><ellipse cx="90" cy="156" rx="68" ry="12" fill="#ba8560" opacity=".3"/><path d="M38 25H142L128 149Q90 165 52 149Z" fill="#edfaff" stroke="#46648a" stroke-width="4"/><path d="M46 65H134L124 145Q90 158 56 145Z" fill="#63c7f3"/><ellipse cx="90" cy="65" rx="44" ry="9" fill="#b2edff"/><ellipse cx="90" cy="25" rx="52" ry="9" fill="#fff" stroke="#46648a" stroke-width="4"/><path d="M56 46L65 133" stroke="#fff" stroke-width="7" stroke-linecap="round"/><g fill="#dbf8ff"><circle cx="100" cy="91" r="6"/><circle cx="112" cy="113" r="4"/><circle cx="86" cy="125" r="3"/></g></symbol>
+<symbol id="coffee" viewBox="0 0 180 180"><ellipse cx="90" cy="155" rx="82" ry="12" fill="#ba8560" opacity=".3"/><ellipse cx="88" cy="146" rx="79" ry="15" fill="#fff6e3" stroke="#583b50" stroke-width="4"/><path d="M126 80C181 64 175 127 127 121" fill="none" stroke="#583b50" stroke-width="17"/><path d="M126 80C181 64 175 127 127 121" fill="none" stroke="#fa8a63" stroke-width="9"/><path d="M23 68Q24 148 81 148Q138 148 139 68Z" fill="#fa8a63" stroke="#583b50" stroke-width="4"/><ellipse cx="81" cy="68" rx="58" ry="17" fill="#fff6e3" stroke="#583b50" stroke-width="4"/><ellipse cx="81" cy="71" rx="48" ry="11" fill="#65381f"/><path d="M43 95q5 21 17 26" stroke="#ffcfaa" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M65 45q-11-9 0-18t0-17M94 41q-11-9 0-18t0-17" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/></symbol>
+<symbol id="rice" viewBox="0 0 180 180">
+<ellipse cx="90" cy="157" rx="72" ry="12" fill="#ba8560" opacity=".3"/>
+<path d="M22 89Q13 67 31 61Q29 44 49 43Q54 26 73 31Q91 13 107 30Q130 22 135 46Q155 43 153 66Q165 72 157 90Z" fill="#fffdf7" stroke="#655775" stroke-width="4"/>
+<path d="M44 61l6 -4m15 -13l7 3m11 14l5 -6m14 -13l6 3m17 14l8 3m-72 9l5 -4m40 7l6 -4" stroke="#e7dcc6" stroke-width="6" stroke-linecap="round"/>
+<rect x="57" y="141" width="66" height="15" rx="6" fill="#527bb2" stroke="#374264" stroke-width="4"/>
+<path d="M15 80Q21 149 90 149T165 80Z" fill="#79b4d2" stroke="#374264" stroke-width="4"/>
+<path d="M21 96H159M29 114H151" stroke="#fff6de" stroke-width="5"/><g fill="#fff6de"><circle cx="57" cy="105" r="4"/><circle cx="90" cy="105" r="4"/><circle cx="123" cy="105" r="4"/></g></symbol>
+<symbol id="strawberry" viewBox="0 0 180 180">
+<ellipse cx="90" cy="155" rx="55" ry="10" fill="#ba8560" opacity=".3"/>
+<path d="M90 48C33 19 8 71 48 118Q90 185 132 118C172 71 147 19 90 48Z" fill="#f0535b" stroke="#842f49" stroke-width="4"/>
+<path d="M91 43Q80 19 101 11" fill="none" stroke="#29644e" stroke-width="8" stroke-linecap="round"/>
+<path d="M91 42Q73 21 44 31L70 46 49 58 79 56 91 75 100 55 132 59 111 44 134 30Q110 25 91 42Z" stroke="#29644e" stroke-width="3" fill="#65ad5e"/>
+<path d="M50 78v4m20-9v4m41-4v4m18 1v4M66 100v4m24-12v4m24 4v4m-35 14v4m21-4v4m-10 10v3" stroke="#ffe998" stroke-width="5" stroke-linecap="round"/>
+</symbol><symbol id="book" viewBox="0 0 180 180">
+<ellipse cx="91" cy="155" rx="76" ry="11" fill="#ba8560" opacity=".35"/>
+<g stroke="#3d365d" stroke-width="4" stroke-linejoin="round">
+<path d="M16 54Q13 39 29 38L109 19 163 119V138L65 158Q50 160 42 142Z" fill="#6552a1"/>
+<path d="M58 129L158 109V131L58 152Q44 143 58 129Z" fill="#fff6d8"/>
+<path d="M57 130L16 51Q16 43 26 40L115 21 162 109Z" fill="#438b83"/>
+<path d="M30 40L73 126" fill="none"/>
+<path d="M116 128L136 124V158L125 150 116 161Z" fill="#f78262" stroke-width="2"/></g>
+<path d="M73 54L119 45M86 64L116 58" stroke="#ffe3a2" stroke-width="5" stroke-linecap="round"/>
+<path d="M94 76Q104 93 120 87Q111 97 116 108Q106 95 92 98Q102 89 94 76" fill="#ffdc91"/></symbol>
+<symbol id="chair" viewBox="0 0 180 180">
+<ellipse cx="92" cy="159" rx="70" ry="11" fill="#ba8560" opacity=".35"/>
+<g stroke="#613752" stroke-width="4" stroke-linejoin="round" fill="#c47952">
+<path d="M31 29H42L53 151H41ZM110 29H121L132 148H121Z"/>
+<rect x="24" y="18" width="104" height="54" rx="18" fill="#ec9861"/>
+<path d="M57 108H70L64 163H51ZM132 105H145L152 163H139Z"/>
+<path d="M31 98L113 90 153 106V120H53L31 108Z"/>
+<path d="M31 100Q29 89 42 86H114Q150 86 153 106H54Z" fill="#facc75"/>
+</g><path d="M41 35Q76 26 111 35" fill="none" stroke="#ffd1a8" stroke-width="6" stroke-linecap="round"/></symbol>
+<symbol id="morning" viewBox="0 0 180 180">
+<rect x="7" y="9" width="166" height="162" rx="28" fill="#ffdcab" stroke="#734b60" stroke-width="5"/>
+<circle cx="90" cy="97" r="36" fill="#ff9144"/>
+<path d="M90 33V48M46 50L57 62M134 50L123 62M29 89H43M151 89H137" stroke="#ee743a" stroke-width="7" stroke-linecap="round"/>
+<path d="M11 112Q54 86 99 115T169 105V144Q169 168 142 168H36Q11 168 11 142Z" fill="#759e87"/>
+<path d="M11 135Q61 157 110 130T169 130V143Q169 168 142 168H36Q11 168 11 142Z" fill="#46697b"/>
+<path d="M69 141h44m-32 12h23" stroke="#ffd285" stroke-width="5" stroke-linecap="round"/>
+</symbol>
+<symbol id="night" viewBox="0 0 180 180"><rect x="7" y="9" width="166" height="162" rx="28" fill="#302e66" stroke="#30254d" stroke-width="5"/>
+<path d="M106 30A38 38 0 1 0 134 89A45 45 0 0 1 106 30" fill="#fff1b0"/>
+<g fill="#fff"><circle cx="33" cy="43" r="3"/><circle cx="47" cy="91" r="2"/><circle cx="138" cy="65" r="3"/><path d="M54 49l3 10 10 3-10 3-3 10-3-10-10-3 10-3ZM136 20l3 10 10 3-10 3-3 10-3-10-10-3 10-3Z"/></g>
+<path d="M11 112Q54 86 99 115T169 105V144Q169 168 142 168H36Q11 168 11 142Z" fill="#665685"/>
+<path d="M11 135Q61 157 110 130T169 130V143Q169 168 142 168H36Q11 168 11 142Z" fill="#252846"/>
+<path d="M69 141h44m-32 12h23" stroke="#d5d1ff" stroke-width="5" stroke-linecap="round"/></symbol><symbol id="friend" viewBox="0 0 180 180">
+<path d="M40 165Q40 107 90 105T140 165" fill="#7561b0" stroke="#493756" stroke-width="4"/>
+<path d="M34 65L32 20Q34 13 68 38Q90 32 112 38Q147 12 148 21L145 65C177 153 2 153 34 65Z" fill="#ffbf79" stroke="#493756" stroke-width="4"/>
+<path fill="#e78478" d="M41 34L56 43 43 51ZM137 34L124 43 136 51Z"/>
+<path d="M78 39L80 52M91 37V53M103 39L101 52" stroke="#ce7843" stroke-width="5" stroke-linecap="round"/>
+<g fill="#f48c79"><ellipse cx="54" cy="91" rx="10" ry="6"/><ellipse cx="126" cy="91" rx="10" ry="6"/></g>
+<path d="M85 84H95L90 90Z" fill="#493756"/><path d="M76 91q7 10 14 0q7 10 14 0M19 87l21 3m-20 9 21-3m120-9-21 3m20 9-21-3" fill="none" stroke="#493756" stroke-width="3" stroke-linecap="round"/>
+</symbol>
+<symbol id="hello" viewBox="0 0 180 180">
+<rect x="3" y="3" width="174" height="174" rx="20" fill="#d4edff"/>
+<path d="M30 165V48Q30 14 78 14T126 48V165" stroke="#97745f" stroke-width="8" fill="#fff0c7"/>
+<g transform="translate(0 17) scale(.86)"><use href="#friend" width="180" height="180"/><g fill="#493756"><circle cx="64" cy="76" r="6"/><circle cx="116" cy="76" r="6"/></g></g>
+<path d="M109 139Q129 129 126 104C118 75 164 74 158 108Q155 148 122 158" fill="#ffbf79" stroke="#493756" stroke-width="4"/>
+<g fill="#d77a6b"><circle cx="142" cy="107" r="7"/><circle cx="134" cy="98" r="3"/><circle cx="143" cy="95" r="3"/><circle cx="151" cy="99" r="3"/></g>
+<path d="M145 73q13 1 18 12M145 61q20 2 27 17" fill="none" stroke="#564195" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="thanks" viewBox="0 0 180 180">
+<rect x="3" y="3" width="174" height="174" rx="20" fill="#ffe1da"/>
+<g transform="translate(6 18) scale(.79)"><use href="#friend" width="180" height="180"/><path d="M53 76q10 11 20 0m34 0q10 11 20 0" fill="none" stroke="#493756" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M141 61Q103 33 122 22Q133 15 141 29Q152 12 164 24Q176 37 141 61" fill="#e44c71"/>
+<rect x="6" y="139" width="168" height="32" rx="12" fill="#e4ad78"/><use href="#coffee" x="71" y="80" width="92" height="92"/>
+</symbol><symbol id="newspaper" viewBox="0 0 180 180">
+<ellipse cx="91" cy="156" rx="78" ry="11" fill="#604b78" opacity=".17"/>
+<g transform="rotate(-7 90 90)" stroke="#35435e" stroke-linejoin="round">
+<path d="M38 52H170V138Q170 153 155 153H38Z" fill="#b7c2ce" stroke-width="4"/>
+<path d="M14 23H150V139Q150 153 160 153H29Q14 153 14 138Z" fill="#fffdf6" stroke-width="4"/>
+<path d="M28 38H136" stroke-width="3"/><path d="M28 49H136" stroke-width="11"/><path d="M28 61H136" stroke-width="2"/>
+<rect x="28" y="71" width="55" height="42" rx="2" fill="#a1cde6" stroke-width="2"/>
+<circle cx="67" cy="82" r="7" fill="#ffe49b" stroke="none"/><path d="M29 111L46 87 59 103 70 94 82 112Z" fill="#468977" stroke="none"/>
+<path stroke-width="4" d="M94 73H136M94 83H136M94 93H136M94 103H136M94 113H124M28 125H78M28 135H78M94 125H136M94 135H126"/></g></symbol><symbol id="table" viewBox="0 0 180 180">
+<ellipse cx="90" cy="154" rx="82" ry="12" fill="#493756" opacity=".13"/>
+<g stroke="#54364e" stroke-width="4" stroke-linejoin="round">
+<path fill="#a96a4c" d="M36 53H49V131H36ZM130 53H143V131H130Z"/>
+<path fill="#ca8553" d="M19 81H161V103H19ZM22 98H37L34 157H21ZM143 98H158L159 157H146Z"/>
+<path fill="#e5965e" d="M9 74H171V90H9Z"/>
+<path fill="#ffcf87" d="M9 74L36 39H144L171 74Z"/></g>
+<path d="M46 50h80M35 64h55m24 0h29" stroke="#e9a56b" stroke-width="4" stroke-linecap="round"/>
+</symbol></defs></svg>
+<main><small id="stage"></small><h1 id="title"></h1>
+<div class="scene"><svg class="cafe" viewBox="0 0 540 330" aria-hidden="true">
+<circle cx="72" cy="90" r="42" fill="#fff2b9"/><path d="M0 171Q80 83 180 158T350 158T540 126V226H0" fill="#a4c3df"/>
+<path d="M0 212Q84 144 189 192T382 186T540 162V225H0" fill="#83afa9"/>
+<path d="M230 195V129L245 84L271 106L302 84L315 131V193Z" fill="#ffce8e" stroke="#694058" stroke-width="4" transform="translate(0 -31)"/>
+<g fill="#53354b"><circle cx="249" cy="101" r="5"/><circle cx="294" cy="101" r="5"/></g><path d="M262 115q5 9 10 0q5 9 10 0" stroke="#53354b" stroke-width="3" fill="none"/>
+<path d="M0 0H540V31H0" fill="#8065c0"/><path d="M0 23H540" stroke="#fff4df" stroke-dasharray="45 45" stroke-width="46"/><path d="M0 46H540" stroke="#554181" stroke-width="3"/>
+</svg><div class="tray" id="tray"></div></div>
+<div id="receipt" hidden></div><div id="hint" role="status"></div>
+<div class="controls"><button id="play">▶ Listen</button><button id="slow">▶ Slower</button></div>
+<p id="status" role="alert" hidden></p>
+<button id="next" class="go"></button><div><button id="help">Show the words</button><div id="label" hidden></div></div>
+<a id="all" hidden href="./">All Korean lessons</a></main><footer><button id="restart">Start over</button><details><summary>Audio credits</summary><p>Table, newspaper, hello, thank you, morning, night, book, chair, water, coffee and rice by HappyMidnight via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Slow replay changes playback speed only.</p><a href="https://commons.wikimedia.org/wiki/File:Ko-물.ogg">물</a> · <a href="https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-커피.wav">커피</a> · <a href="https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-밥.wav">밥</a> · <a href="https://commons.wikimedia.org/wiki/File:Ko-책.ogg">책</a> · <a href="https://commons.wikimedia.org/wiki/File:Ko-탁자.ogg">탁자</a> · <a href="https://commons.wikimedia.org/wiki/File:Ko-신문.ogg">신문</a> · <a href="https://commons.wikimedia.org/wiki/File:Ko-의자.ogg">의자</a> · <a href="https://commons.wikimedia.org/wiki/File:Ko-아침.ogg">아침</a> · <a href="https://commons.wikimedia.org/wiki/File:Ko-밤(단음).ogg">밤</a> · <a href="https://commons.wikimedia.org/wiki/File:안녕하세요.ogg">안녕하세요</a> · <a href="https://commons.wikimedia.org/wiki/File:Ko-감사합니다.oga">감사합니다</a><p><a href="https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-호로조-딸기.wav">딸기</a> by 호로조 via Wikimedia Commons · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</p></details></footer>
+<script>
+const $=id=>document.getElementById(id),names=['water','coffee','rice','strawberry','book','chair','morning','night','hello','thanks','newspaper','table'],ko=['물','커피','밥','딸기','책','의자','아침','밤','안녕하세요','감사합니다','신문','탁자'],urls=['https://upload.wikimedia.org/wikipedia/commons/f/f5/Ko-%EB%AC%BC.ogg','https://upload.wikimedia.org/wikipedia/commons/7/7f/LL-Q9176_%28kor%29-HappyMidnight-%EC%BB%A4%ED%94%BC.wav','https://upload.wikimedia.org/wikipedia/commons/1/16/LL-Q9176_%28kor%29-HappyMidnight-%EB%B0%A5.wav','https://upload.wikimedia.org/wikipedia/commons/f/f2/LL-Q9176_%28kor%29-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%94%B8%EA%B8%B0.wav','https://upload.wikimedia.org/wikipedia/commons/f/fe/Ko-%EC%B1%85.ogg','https://upload.wikimedia.org/wikipedia/commons/9/9c/Ko-%EC%9D%98%EC%9E%90.ogg','https://upload.wikimedia.org/wikipedia/commons/1/14/Ko-%EC%95%84%EC%B9%A8.ogg','https://upload.wikimedia.org/wikipedia/commons/4/48/Ko-%EB%B0%A4%28%EB%8B%A8%EC%9D%8C%29.ogg','https://upload.wikimedia.org/wikipedia/commons/f/fb/%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.ogg','https://upload.wikimedia.org/wikipedia/commons/f/f0/Ko-%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4.oga','https://upload.wikimedia.org/wikipedia/commons/a/a1/Ko-%EC%8B%A0%EB%AC%B8.ogg','https://upload.wikimedia.org/wikipedia/commons/3/33/Ko-%ED%83%81%EC%9E%90.ogg'],clips=urls.map(s=>new Audio(s))
+let step=0,round=[],current=0,solved=false,active,serial=0
+function stop(){document.querySelectorAll(".playing").forEach(e=>e.classList.remove("playing"));serial++;if(active)active.pause();$('play').classList.remove('playing');$('slow').classList.remove('playing');$('status').hidden=true}
+function hear(i=current,rate=1,custom){
+ stop();const key=serial,a=active=clips[i],b=custom||$(rate===1?'play':'slow')
+ function fail(){if(key!==serial)return;b.classList.remove('playing');$('status').hidden=false;$('status').innerHTML='Audio unavailable. <a href="'+urls[i]+'" target="_blank" rel="noopener">Open recording</a> or try again.'}
+ if(a.error)a.load()
+ a.currentTime=0;a.playbackRate=rate;a.preservesPitch=true;b.classList.add('playing')
+ a.onended=()=>{if(key===serial)b.classList.remove('playing')};a.onerror=fail;a.play().catch(fail)
+}
+function icon(i){return '<svg aria-hidden="true" viewBox="0 0 180 180"><use href="#'+names[i]+'"/></svg>'}
+const $tray=$('tray'),$next=$('next'),$hint=$('hint')
+let lost,spot,drink
+function start(){
+ step=0;let previous=lost,where=spot;lost=Math.random()<.5?4:10;spot=Math.random()<.5?5:11;if(previous===lost&&where===spot)spot=spot===5?11:5;drink=Math.random()<.5?0:1
+ round=[11,6,8,drink,7,lost,spot,9]
+ show()
+}
+const meaning=i=>'<b lang="ko">'+ko[i]+'</b> · '+(i===9?'Thank you':names[i])
+function picture(i,action){
+ let b=document.createElement('button');b.setAttribute('aria-label',names[i]);b.innerHTML=icon(i);b.onclick=()=>action(i,b);return b
+}
+function drawFound(){
+ let o=spot===11?[70,22,64]:[79,56,52]
+ $tray.innerHTML='<div class="still"><svg viewBox="0 0 180 180" role="img" aria-label="'+names[lost]+' on the '+names[spot]+'"><use href="#'+names[spot]+'" width="180" height="180"/><use href="#'+names[lost]+'" x="'+o[0]+'" y="'+o[1]+'" width="'+o[2]+'" height="'+o[2]+'"/></svg></div>'
+}
+function choose(i,b){
+ if(!step||step===8){hear(i);return}
+ if(solved)return
+ if(i!==current){b.classList.add('dim');$hint.textContent='Listen again. Try the other picture.';hear();return}
+ solved=true
+ for(let p of $tray.children)p.disabled=true
+ b.classList.add('found')
+ if(step===6)drawFound()
+ $hint.textContent=['','The café opens.','A reader waves from the door.','You bring the drink. The reader settles in.','It’s closing time. The reader rushes back.','Now you know what to look for.','You found it!','The reader smiles and takes it home.'][step]
+ $next.hidden=false;hear()
+}
+function show(){
+ stop();solved=false;current=round[step]??lost
+ let end=step===8
+ $('stage').textContent='Lesson 7 · Lost and found · '+(!step?'One new sound':end?'Story complete':step+' of 7')
+ $('title').textContent=['A spot by the window','When does the story begin?','What does the reader say?','What would they like?','When do they return?','What did they leave behind?','Where should you look?','What do they say now?','Mystery solved!'][step]
+ $hint.textContent=!step?'Tap the picture to listen.':end?'Tap the pictures below to replay the story, one sound at a time.':'Listen and choose a picture.'
+ $('label').hidden=true;$('help').textContent='Show the words'
+ $('label').innerHTML=(end?round.slice(1):[current]).map(meaning).join('<br>')
+ $('receipt').hidden=!end;$('receipt').innerHTML=''
+ $tray.innerHTML='';$tray.parentElement.className='scene '+(step>4?'dusk':step>1&&step<4?'dawn':'')
+ if(end){
+ drawFound()
+ for(let i of round.slice(1))$('receipt').append(picture(i,(j,b)=>hear(j,1,b)))
+ }else{
+ let pics=[[11],[6,7],[8,9],[1,0],[6,7],[4,10],[5,11],[8,9]][step]
+ if(Math.random()<.5)pics.reverse()
+ for(let i of pics){let b=picture(i,choose);b.className='drink';$tray.append(b)}
+ }
+ $('play').parentElement.hidden=end;$('play').textContent=step?'▶ Replay':'▶ Listen'
+ $next.hidden=step>0&&!end;$next.textContent=end?'New story →':step===0?'Begin the story →':step===7?'See your story →':'Next →'
+ $('all').hidden=!end
+ if(step&&!end)hear()
+}
+$('next').onclick=()=>{if(step===8)start();else{step++;show()}}
+$('restart').onclick=start;$('play').onclick=()=>hear();$('slow').onclick=()=>hear(current,.8)
+$('help').onclick=()=>{$('label').hidden=!$('label').hidden;$('help').textContent=$('label').hidden?'Show the words':'Hide the words'}
+start()
+</script></html>
