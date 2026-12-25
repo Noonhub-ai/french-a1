@@ -20,7 +20,7 @@
 <div class="controls"><button id="play">▶ Listen</button><button id="slow">▶ Slower</button></div>
 <p id="status" role="alert" hidden></p>
 <button id="next" class="go"></button><div><button id="help">Show the words</button><div id="label" hidden></div></div>
-</main><footer><button id="restart">Start over</button><details><summary>Audio credits</summary><p>Original recordings by HappyMidnight via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Slow replay changes playback speed only.</p><a href="https://commons.wikimedia.org/wiki/File:Ko-물.ogg">물</a> · <a href="https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-커피.wav">커피</a></details></footer>
+<div><a href="listen2.html" style="display:inline-block;padding:12px;font-weight:650">Lesson 2 · Food and drinks →</a></div></main><footer><button id="restart">Start over</button><details><summary>Audio credits</summary><p>Original recordings by HappyMidnight via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Slow replay changes playback speed only.</p><a href="https://commons.wikimedia.org/wiki/File:Ko-물.ogg">물</a> · <a href="https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-커피.wav">커피</a></details></footer>
 <script>
 const $=id=>document.getElementById(id),names=['water','coffee'],ko=['물','커피'],urls=['https://upload.wikimedia.org/wikipedia/commons/f/f5/Ko-%EB%AC%BC.ogg','https://upload.wikimedia.org/wikipedia/commons/7/7f/LL-Q9176_%28kor%29-HappyMidnight-%EC%BB%A4%ED%94%BC.wav'],clips=urls.map(s=>new Audio(s))
 let step=0,round=[],current=0,solved=false,active,serial=0
